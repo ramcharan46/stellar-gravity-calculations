@@ -17,3 +17,5 @@ python gravity.py
 
 - [gravity.py](gravity.py)
 - [stars.csv](stars.csv)
+
+The gravity formula also multiplies the already-converted values by Earth unit factors. Treat the printed results as exercise output until the calculation is corrected to use `G × mass / radius²` with SI units.
